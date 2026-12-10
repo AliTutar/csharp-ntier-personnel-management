@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EntityLayer/EntityLayer.csproj" />
+  <Project Path="NkatmanliMimari/NkatmanliMimari.csproj" />
+</Solution>
