@@ -33,5 +33,41 @@ namespace DataAccessLayer
             dr.Close();
             return degerler;
         }
+
+
+            public static int PersonelEkle (EntityPersonel p)
+  {
+
+            SqlCommand komut2 = new SqlCommand("insert into  TBLBILGI (Ad,Soyad,Gorev,Maas,Sehir) VALUES (@p1,@p2,@p3,@p4,@p5");
+
+            if(komut2.Connection.State!=ConnectionState.Open)
+            {
+                komut2.Connection.Open();
+            }
+
+            komut2.Parameters.AddWithValue("@p1", p.Ad);
+            komut2.Parameters.AddWithValue("@p2", p.Soyad);
+            komut2.Parameters.AddWithValue("@p3", p.Gorev);
+            komut2.Parameters.AddWithValue("@p4", p.Maas);
+            komut2.Parameters.AddWithValue("@p5", p.Sehir);
+            return komut2.ExecuteNonQuery();
+
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        }
     }
-}
+
