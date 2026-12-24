@@ -38,7 +38,7 @@ namespace DataAccessLayer
             public static int PersonelEkle (EntityPersonel p)
   {
 
-            SqlCommand komut2 = new SqlCommand("insert into  TBLBILGI (Ad,Soyad,Gorev,Maas,Sehir) VALUES (@p1,@p2,@p3,@p4,@p5");
+            SqlCommand komut2 = new SqlCommand("insert into  TBLBILGI (Ad,Soyad,Gorev,Maas,Sehir) VALUES (@p1,@p2,@p3,@p4,@p5",baglanti.bgl);
 
             if(komut2.Connection.State!=ConnectionState.Open)
             {

@@ -31,17 +31,18 @@
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.TxtAd = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.TxtSoyad = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
-            this.textBox4 = new System.Windows.Forms.TextBox();
+            this.TxtMaas = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
-            this.textBox5 = new System.Windows.Forms.TextBox();
+            this.TxtSehir = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
-            this.textBox6 = new System.Windows.Forms.TextBox();
+            this.TxtGorev = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
+            this.button2 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -72,12 +73,12 @@
             this.textBox1.Size = new System.Drawing.Size(153, 29);
             this.textBox1.TabIndex = 2;
             // 
-            // textBox2
+            // TxtAd
             // 
-            this.textBox2.Location = new System.Drawing.Point(84, 53);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(153, 29);
-            this.textBox2.TabIndex = 4;
+            this.TxtAd.Location = new System.Drawing.Point(84, 53);
+            this.TxtAd.Name = "TxtAd";
+            this.TxtAd.Size = new System.Drawing.Size(153, 29);
+            this.TxtAd.TabIndex = 4;
             // 
             // label2
             // 
@@ -89,12 +90,12 @@
             this.label2.TabIndex = 3;
             this.label2.Text = "AD:";
             // 
-            // textBox3
+            // TxtSoyad
             // 
-            this.textBox3.Location = new System.Drawing.Point(84, 88);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(153, 29);
-            this.textBox3.TabIndex = 6;
+            this.TxtSoyad.Location = new System.Drawing.Point(84, 88);
+            this.TxtSoyad.Name = "TxtSoyad";
+            this.TxtSoyad.Size = new System.Drawing.Size(153, 29);
+            this.TxtSoyad.TabIndex = 6;
             // 
             // label3
             // 
@@ -106,12 +107,12 @@
             this.label3.TabIndex = 5;
             this.label3.Text = "SOYAD:";
             // 
-            // textBox4
+            // TxtMaas
             // 
-            this.textBox4.Location = new System.Drawing.Point(84, 124);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(153, 29);
-            this.textBox4.TabIndex = 8;
+            this.TxtMaas.Location = new System.Drawing.Point(84, 124);
+            this.TxtMaas.Name = "TxtMaas";
+            this.TxtMaas.Size = new System.Drawing.Size(153, 29);
+            this.TxtMaas.TabIndex = 8;
             // 
             // label4
             // 
@@ -123,12 +124,12 @@
             this.label4.TabIndex = 7;
             this.label4.Text = "MAAŞ:";
             // 
-            // textBox5
+            // TxtSehir
             // 
-            this.textBox5.Location = new System.Drawing.Point(342, 53);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(153, 29);
-            this.textBox5.TabIndex = 10;
+            this.TxtSehir.Location = new System.Drawing.Point(342, 53);
+            this.TxtSehir.Name = "TxtSehir";
+            this.TxtSehir.Size = new System.Drawing.Size(153, 29);
+            this.TxtSehir.TabIndex = 10;
             // 
             // label5
             // 
@@ -140,12 +141,12 @@
             this.label5.TabIndex = 9;
             this.label5.Text = "SEHİR:";
             // 
-            // textBox6
+            // TxtGorev
             // 
-            this.textBox6.Location = new System.Drawing.Point(342, 19);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(153, 29);
-            this.textBox6.TabIndex = 12;
+            this.TxtGorev.Location = new System.Drawing.Point(342, 19);
+            this.TxtGorev.Name = "TxtGorev";
+            this.TxtGorev.Size = new System.Drawing.Size(153, 29);
+            this.TxtGorev.TabIndex = 12;
             // 
             // label6
             // 
@@ -169,22 +170,35 @@
             this.button1.UseVisualStyleBackColor = false;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
+            // button2
+            // 
+            this.button2.BackColor = System.Drawing.SystemColors.ButtonFace;
+            this.button2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.button2.Location = new System.Drawing.Point(527, 60);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(126, 42);
+            this.button2.TabIndex = 14;
+            this.button2.Text = "EKLE";
+            this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.AppWorkspace;
             this.ClientSize = new System.Drawing.Size(1140, 417);
+            this.Controls.Add(this.button2);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox6);
+            this.Controls.Add(this.TxtGorev);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.textBox5);
+            this.Controls.Add(this.TxtSehir);
             this.Controls.Add(this.label5);
-            this.Controls.Add(this.textBox4);
+            this.Controls.Add(this.TxtMaas);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.textBox3);
+            this.Controls.Add(this.TxtSoyad);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.TxtAd);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.label1);
@@ -204,17 +218,18 @@
         private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.TextBox TxtAd;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox TxtSoyad;
         private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.TextBox textBox4;
+        private System.Windows.Forms.TextBox TxtMaas;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.TextBox TxtSehir;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox textBox6;
+        private System.Windows.Forms.TextBox TxtGorev;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button button2;
     }
 }
 

@@ -25,5 +25,17 @@ namespace NkatmanliMimari
             List<EntityPersonel> PerList = LogicPersonel.LLPersonelListesi();
             dataGridView1.DataSource = PerList;
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+           EntityPersonel ent = new EntityPersonel();
+            ent.Ad = TxtAd.Text;
+            ent.Soyad = TxtSoyad.Text;
+            ent.Maas = short.Parse(TxtMaas.Text);
+            ent.Gorev = TxtGorev.Text;
+            ent.Sehir = TxtSehir.Text;
+            LogicPersonel.LLPersonelEkle(ent);
+
+        }
     }
 }
