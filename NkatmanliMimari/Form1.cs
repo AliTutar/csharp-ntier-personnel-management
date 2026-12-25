@@ -37,5 +37,12 @@ namespace NkatmanliMimari
             LogicPersonel.LLPersonelEkle(ent);
 
         }
+
+        private void BtnSil_Click(object sender, EventArgs e)
+        {
+            EntityPersonel ent = new EntityPersonel();
+            ent.Id = Convert.ToInt32(textBox1.Text);
+            LogicPersonel.LLPersonelSil(ent.Id);
+        }
     }
 }

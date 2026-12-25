@@ -16,7 +16,7 @@ namespace LogicLayer
 
         public static int LLPersonelEkle(EntityPersonel p)
         {
-            if(p.Ad!=""&& p.Soyad!=""&& p.Maas>=3500&&  p.Ad.Length <= 3)
+            if(p.Ad!=""&& p.Soyad!=""&& p.Maas>=3500&&  p.Ad.Length >= 3)
             {
                 return DALPersonel.PersonelEkle(p);
             }
@@ -26,7 +26,17 @@ namespace LogicLayer
                 
             }
         }
-
+        public static bool LLPersonelSil( int per)
+        {
+            if (per>=1)
+            {
+                return DALPersonel.PersonelSil(per);
+            }
+            else
+            {
+                return false;
+            }
+        }
 
 
     }

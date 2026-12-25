@@ -38,7 +38,7 @@ namespace DataAccessLayer
             public static int PersonelEkle (EntityPersonel p)
   {
 
-            SqlCommand komut2 = new SqlCommand("insert into  TBLBILGI (Ad,Soyad,Gorev,Maas,Sehir) VALUES (@p1,@p2,@p3,@p4,@p5",baglanti.bgl);
+            SqlCommand komut2 = new SqlCommand("insert into  TBLBILGI (Ad,Soyad,Gorev,Maas,SEHIR) VALUES (@p1,@p2,@p3,@p4,@p5)",baglanti.bgl);
 
             if(komut2.Connection.State!=ConnectionState.Open)
             {
@@ -52,8 +52,17 @@ namespace DataAccessLayer
             komut2.Parameters.AddWithValue("@p5", p.Sehir);
             return komut2.ExecuteNonQuery();
 
+             }
+            public static bool PersonelSil(int  p)
+        {
+            SqlCommand komut3 = new SqlCommand("Delete From TBLBILGI where ID=@p1", baglanti.bgl);
+            if (komut3.Connection.State != ConnectionState.Open)
+            {
+                komut3.Connection.Open();
+            }
+            komut3.Parameters.AddWithValue("@p1", p);
+            return komut3.ExecuteNonQuery() > 0;
         }
-
 
 
 
